@@ -222,8 +222,25 @@ textarea {
   gap: 72px;
   align-items: center;
 }
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.hero-portrait {
+  width: clamp(120px, 12vw, 150px);
+  aspect-ratio: 1;
+  flex: 0 0 auto;
+  object-fit: cover;
+  object-position: center 30%;
+  border: 2px solid var(--primary);
+  border-radius: 50%;
+  box-shadow: var(--glow);
+}
 .hero-title {
-  font-size: 76px;
+  flex: 1;
+  min-width: 0;
+  font-size: 64px;
   line-height: 1.07;
   font-weight: 800;
   margin: 22px 0;
@@ -562,7 +579,7 @@ textarea {
     gap: 35px;
   }
   .hero-title {
-    font-size: 64px;
+    font-size: 54px;
   }
   .nav-desktop {
     gap: 20px;
@@ -622,8 +639,14 @@ textarea {
   }
 }
 @media (max-width: 520px) {
+  .hero-identity {
+    gap: 12px;
+  }
+  .hero-portrait {
+    width: clamp(80px, 24vw, 120px);
+  }
   .hero-title {
-    font-size: 48px;
+    font-size: clamp(36px, 10vw, 48px);
   }
   .project-grid {
     grid-template-columns: 1fr;

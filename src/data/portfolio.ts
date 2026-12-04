@@ -6,6 +6,7 @@ export const profile = {
   email: "kunaldeshmukh2027@gmail.com",
   phone: "+91 7038893967",
   location: "Pune, Maharashtra, India",
+  photoUrl: "/images/kunal-deshmukh.png",
   github: "https://github.com/KunalDeshmukh7038",
   linkedin: "https://linkedin.com/in/kunaldeshmukh34",
   experienceDates: "December 2025 – December 2026",

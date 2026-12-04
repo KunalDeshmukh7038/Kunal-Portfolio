@@ -282,13 +282,21 @@ export function Portfolio() {
                   <span className="status-dot" /> OPEN TO OPPORTUNITIES
                 </div>
                 <p className="hero-kicker mt-8">Hello, I am</p>
-                <h1 className="hero-title">
-                  KUNAL
-                  <br />
-                  <span>
-                    DESHMUKH<span className="text-foreground">.</span>
-                  </span>
-                </h1>
+                <div className="hero-identity">
+                  <h1 className="hero-title">
+                    KUNAL
+                    <br />
+                    <span>
+                      DESHMUKH<span className="text-foreground">.</span>
+                    </span>
+                  </h1>
+                  <img
+                    className="hero-portrait"
+                    src={profile.photoUrl}
+                    alt="Portrait of Kunal Deshmukh"
+                    fetchPriority="high"
+                  />
+                </div>
                 <h2 className="flex items-center gap-3 text-lg font-semibold">
                   <span className="text-primary">
                     <TerminalSquare size={20} />
@@ -448,12 +456,12 @@ export function Portfolio() {
             </div>
             <div className="surface p-7">
               <div className="mb-6 flex items-center gap-4">
-                <div
-                  className="grid size-16 shrink-0 place-items-center rounded-md border border-border bg-secondary font-mono text-xl text-primary"
-                  aria-label="Profile photograph placeholder"
-                >
-                  KD
-                </div>
+                <img
+                  className="size-16 shrink-0 rounded-md border border-border object-cover object-[center_30%]"
+                  src={profile.photoUrl}
+                  alt="Portrait of Kunal Deshmukh"
+                  loading="lazy"
+                />
                 <div>
                   <h3 className="font-semibold">Kunal Deshmukh</h3>
                   <p className="mt-1 text-[11px] text-muted-foreground">Desktop Support Engineer</p>
